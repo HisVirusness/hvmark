@@ -358,7 +358,7 @@ function hvmark(string $line): string {
 // Typical Application:
 //      "$hvmark_input" is the entire declared page/post in hVmark that'll
 //      be output to HTML in the workflow.
-// $lines = preg_split('/\R/', $hvmark_input, -1, PREG_SPLIT_NO_EMPTY);
+// $lines = preg_split('/\R/u', $hvmark_input, -1, PREG_SPLIT_NO_EMPTY);
 // $output = hvmark_web($lines);
 // hvmark_gentoc($output);
 // echo $output;
